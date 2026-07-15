@@ -2,14 +2,14 @@
   <img src="Cover/Cover.png" width="120%">
 </p>
 
-🩺 **Pneumonia Detection from Chest X-Ray Images using EfficientNetB0**
+ **Pneumonia Detection from Chest X-Ray Images using EfficientNetB0**
 
 A deep learning model to classify **Chest X-Ray images** into **Pneumonia** or **Normal** using **EfficientNetB0 (Transfer Learning)**.
 This project demonstrates dataset preprocessing, model training, evaluation metrics, visualization, and medical imaging analysis.
 
 ---
 
-📌 **Project Overview**
+**Project Overview**
 
 Pneumonia is one of the leading causes of hospitalizations.
 Chest X-rays are the primary diagnostic tool, but manual interpretation can be challenging.
@@ -17,7 +17,7 @@ Chest X-rays are the primary diagnostic tool, but manual interpretation can be c
 This project uses deep learning to **automatically detect pneumonia** from X-ray images with high accuracy.
 
 ---
- 📂 **Dataset**
+ **Dataset**
 
 **Source:**
 Kaggle — *Chest X-Ray Images (Pneumonia)*
@@ -38,7 +38,7 @@ Kaggle — *Chest X-Ray Images (Pneumonia)*
 
 ---
 
-🧠 **Model Architecture**
+**Model Architecture**
 
 ### ✔ EfficientNetB0 (pretrained on ImageNet)
 
@@ -63,7 +63,7 @@ This gives strong performance with less training time.
 
 ---
 
- 🚀 **How to Run**
+  **How to Run**
 
 ### 1️⃣ Install requirements
 
@@ -110,7 +110,7 @@ AUC score demonstrates performance beyond simple accuracy.
 (Insert `roc_curve.png`)
 
 ---
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 chest-xray-pneumonia-efficientnet
@@ -129,7 +129,7 @@ chest-xray-pneumonia-efficientnet
 └── README.md
 ```
 
-## 👤 **Author**
+##  **Author**
 
 **Surabhi H R**
 
