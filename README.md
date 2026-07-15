@@ -52,7 +52,7 @@ This gives strong performance with less training time.
 
 ---
 
-🔧 **Technologies Used**
+**Technologies Used**
 
 | Purpose       | Library             |
 | ------------- | ------------------- |
@@ -81,7 +81,7 @@ Chest_Xray_Pneumonia_EfficientNet.ipynb
 
 ---
 
- 📊 **Results**
+  **Results**
 
 ### ✔ **Training & Validation Accuracy**
 
