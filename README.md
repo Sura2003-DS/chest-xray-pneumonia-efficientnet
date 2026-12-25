@@ -27,7 +27,7 @@ A deep learning model that classifies chest X-ray images as **Pneumonia** or **N
 
 The model finds about 95% of the pneumonia cases, but it also flags about 1 in 4 normal X-rays as pneumonia.
 
-![Accuracy](results/accuracy.png)
+![Accuracy](results/Accuracy.png).
 ![Loss](results/loss.png)
 ![Confusion matrix](results/confusion_matrix.png)
 ![ROC curve](results/roc_curve.png)
