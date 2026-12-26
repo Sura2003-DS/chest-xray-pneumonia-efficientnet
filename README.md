@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="Cover/Cover.png" width="120%">
-</p>
+![Pneumonia detection banner](Cover/pneumonia_banner.png)
 
 # 🫁 Pneumonia Detection from Chest X-Ray Images (EfficientNetB0)
 
